@@ -1,0 +1,27 @@
+NOTICE
+
+Base design
+-----------
+The processor core in rtl/ (control FSM, datapath, ALU and ALU sub-units)
+adapts an earlier educational design. The upstream redistribution terms of
+that design have not been verified. This repository grants no rights over the
+upstream material.
+
+Scope of the MIT License
+------------------------
+The MIT License in LICENSE covers only the original contributions of
+Mehdi Bouama:
+
+  - the testbenches and the reference model (tb/);
+  - the Terasic DE1 wrapper and its timing constraints
+    (fpga/de1/proc8_de1_top.vhd, fpga/de1/proc8_de1.sdc);
+  - the ModelSim scripts (sim/modelsim/);
+  - the documentation.
+
+It does not cover the files in rtl/.
+
+Quartus project files
+---------------------
+The Quartus II project and settings files (fpga/de1/proc8_de1.qpf,
+fpga/de1/proc8_de1.qsf) remain subject to any applicable Intel/Altera
+notices and terms.
